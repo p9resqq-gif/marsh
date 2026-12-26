@@ -24,15 +24,16 @@
  </div>
 </section>
 <section id="sborka" aria-label="Сборка изделия">
- <canvas id="tri" role="img" aria-label="Трёхмерный вид изделия"></canvas>
- <div class="ruchka" id="rw" role="slider" tabindex="0" aria-label="Ширина в метрах"><b></b></div>
- <div class="ruchka verh" id="rh" role="slider" tabindex="0" aria-label="Высота от пола до пола в метрах"><b></b></div>
+ <div id="foto" role="img" aria-label="Выбранная лестница"></div>
  <form class="panel" id="panel">
   <fieldset class="izd"><legend>Форма</legend><div id="vid"></div></fieldset>
   <fieldset><legend>Ступени</legend><div id="mat"></div></fieldset>
   <fieldset><legend>Перила</legend><div id="per"></div></fieldset>
+  <fieldset class="mery"><legend>Размеры</legend>
+   <label for="h">От пола до пола <output id="ho"></output></label><input id="h" type="range" min="2.4" max="3.6" step="0.05">
+   <label for="w">Ширина ступени <output id="wo"></output></label><input id="w" type="range" min="0.8" max="1.3" step="0.05"></fieldset>
   <p id="fakt" aria-live="polite"></p>
-  <div class="itog"><output id="cena" aria-live="polite"></output><button type="submit">Отправить мастеру</button><small>Пример сайта. Цены условные, точную называют после замера.</small></div>
+  <div class="itog"><output id="cena" aria-live="polite"></output><button type="submit">Отправить мастеру</button><small>Это пример сайта, цены условные.</small></div>
  </form>
 </section>
 </main>
